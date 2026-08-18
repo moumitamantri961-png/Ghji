@@ -1,0 +1,11 @@
+{
+  "name": "NutriSnap AI",
+  "description": "Snap a photo of your food to get instant nutritional analysis and track your daily intake.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
